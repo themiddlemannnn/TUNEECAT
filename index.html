@@ -36,7 +36,7 @@
         .hero::before { content:'OMOMO'; position:absolute; z-index:-1; right:-.06em; bottom:-.22em; color:rgba(255,255,255,.045); font:clamp(12rem,35vw,36rem)/.8 'Archivo Black',sans-serif; letter-spacing:-.09em; white-space:nowrap; }
         .hero::after { content:''; position:absolute; z-index:-1; width:58vw; height:58vw; max-width:800px; max-height:800px; min-width:500px; min-height:500px; right:-12vw; top:5%; border:1px solid rgba(199,165,106,.2); border-radius:50%; box-shadow:0 0 0 48px rgba(199,165,106,.035),0 0 0 96px rgba(199,165,106,.025); }
         .hero-content { display:grid; grid-template-columns:minmax(280px,.82fr) minmax(0,1.18fr); gap:clamp(38px,7vw,100px); align-items:center; }
-        .artist-image { width:100%; height:min(70vh,740px); min-height:480px; object-fit:cover; object-position:center 28%; display:block; filter:grayscale(1) contrast(1.07); border:1px solid rgba(255,255,255,.35); box-shadow:18px 18px 0 var(--acid); }
+        .artist-image { width:100%; height:min(70vh,740px); min-height:480px; object-fit:cover; object-position:center 28%; display:block; filter:none; border:1px solid rgba(255,255,255,.35); box-shadow:18px 18px 0 var(--acid); }
         .hero-text { display:flex; flex-direction:column; align-items:flex-start; gap:20px; }
         .upcoming-tag { color:var(--ink); background:var(--acid); padding:9px 14px; font-size:.78rem; font-weight:700; letter-spacing:.14em; transform:rotate(-2deg); }
         .artist-name { margin:0; font:clamp(4.6rem,10vw,9.6rem)/.78 'Archivo Black',sans-serif; letter-spacing:-.09em; text-transform:uppercase; }
@@ -58,14 +58,14 @@
         .projects-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
         .project-card { display:block; background:var(--card); border:1px solid var(--line); text-decoration:none; color:inherit; transition:transform .25s ease,box-shadow .25s ease; }
         .project-card:hover { transform:translateY(-7px) rotate(-1deg); box-shadow:8px 8px 0 var(--acid); }
-        .project-img { width:100%; aspect-ratio:1.15; object-fit:cover; display:block; filter:saturate(.85); }
+        .project-img { width:100%; aspect-ratio:1.15; object-fit:cover; display:block; filter:none; }
         .project-info { padding:17px; }
         .project-title { font:1.15rem 'Archivo Black',sans-serif; margin:0 0 5px; }
         .project-year { color:var(--muted); font-size:.85rem; margin:0; }
         .bio { padding:100px 0; background:var(--card); }
         .bio .section-title::after { background:var(--ink); color:#fff; }
         .bio-content { display:grid; grid-template-columns:minmax(240px,.75fr) 1.25fr; gap:clamp(28px,6vw,80px); align-items:center; }
-        .bio-image { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%; filter:grayscale(1); border:2px solid var(--ink); box-shadow:14px 14px 0 rgba(17,18,15,.18); }
+        .bio-image { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center 25%; filter:none; border:2px solid var(--ink); box-shadow:14px 14px 0 rgba(17,18,15,.18); }
         .bio-text { font-size:1.04rem; }
         .bio-text p { margin:0 0 1.2em; }
         .bio-text p:last-child { margin-bottom:0; }
@@ -97,8 +97,8 @@
         @media (max-width:640px) {
             .artist-name { font-size:clamp(3.25rem,17vw,6rem); line-height:.9; }
             .highlight { font-size:1.08em; letter-spacing:-.08em; white-space:nowrap; }
-            .artist-image { width:min(100%,400px); height:auto; aspect-ratio:auto; object-fit:contain; object-position:center; filter:none; }
-            .bio-image { width:min(100%,400px); height:auto; aspect-ratio:auto; object-fit:contain; object-position:center; filter:none; }
+            .artist-image { width:min(100%,400px); height:auto; aspect-ratio:auto; object-fit:contain; object-position:center; }
+            .bio-image { width:min(100%,400px); height:auto; aspect-ratio:auto; object-fit:contain; object-position:center; }
         }
         @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } .reveal { opacity:1; transform:none; } }
     </style>
@@ -137,7 +137,7 @@
     </section>
 
     <section class="links"><div class="container"><h2 class="section-title">Connect With Xtra Ozzed</h2><div class="links-grid"><a href="https://open.spotify.com/artist/3QLqydipj1GRH7ISuOmLMK?si=eFi9DMaOSvWWCCm8-HUxBQ" class="link-card" target="_blank" rel="noopener noreferrer"><i class="fab fa-spotify link-icon"></i><span>Spotify</span></a><a href="https://music.apple.com/us/artist/xtra-ozzed/1774144956" class="link-card" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple link-icon"></i><span>Apple Music</span></a><a href="https://youtube.com/@xtraozzed?si=3MGgzrlBoJ6DB2I1" class="link-card" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube link-icon"></i><span>YouTube</span></a><a href="https://www.instagram.com/xtra_ozzed?igsh=MXBmaDl4OHU0dDNkMQ%3D%3D&utm_source=qr" class="link-card" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram link-icon"></i><span>Instagram</span></a><a href="https://www.tiktok.com/@xtraozzed?_t=ZM-8zaVRXiz3fK&_r=1" class="link-card" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok link-icon"></i><span>TikTok</span></a><a href="https://x.com/xtraozzed?s=21" class="link-card" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter link-icon"></i><span>Twitter</span></a></div></div></section>
-    <footer><div class="container footer-content"><div class="footer-logo">TUNECAT RECORDS</div><p class="copyright">© 2026 Xtra Ozzed under exclusive license to TUNECAT Records</p></div></footer>
+    <footer><div class="container footer-content"><div class="footer-logo">TUNECAT RECORDS</div><p class="copyright">© 2026 Xtra Ozzed under exclusive license to Tunecat Records</p></div></footer>
 
     <script type="module">
         // Import the functions for Firebase v9+ (Modular SDK)
